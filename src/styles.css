@@ -1,0 +1,8 @@
+@import "tailwindcss";
+/*Global Styles, to avoid repetition in tailwind*/
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
