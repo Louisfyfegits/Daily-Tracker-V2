@@ -1,8 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
 @import "tailwindcss";
-/*Global Styles, to avoid repetition in tailwind*/
+
+@font-face {
+  font-family: 'Scratchy';
+  src: url('./assets/fonts/ScratchyRegular-eZyLO.ttf') format('truetype');
+}
+
 * {
   box-sizing: border-box;
+  font-family: 'Scratchy', 'Patrick Hand', cursive;
 }
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+:root {
+  --bg: #faf7f0;
+  --text: #2e2b26;
+  --text-muted: #8a8578;
+  --accent: #1e3a8a;
+  --accent-hover: #16296b;
+  --line: #d8d3c4;
+}
+
 body {
-  margin: 0;
+  background: var(--bg);
+  color: var(--text);
 }
