@@ -22,6 +22,15 @@ export interface Task {
   completed: boolean
   tabId: string | null   // null = home tab 
 }
+//create task factory
+export function createTask(name: string, tabId: string | null = null): Task {
+  return {
+    id: crypto.randomUUID(),//unique id for this task
+    name, //from parameter
+    completed: false, //cant create a completed task
+    tabId, //null or from parameter
+  }
+}
 
 // Definition of a habit
 export interface Habit {
